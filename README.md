@@ -46,7 +46,7 @@ chequered line first to take the trophy.
 
 Open `game/index.html` in any modern browser, or serve the folder
 [![make.fun bounty](https://img.shields.io/badge/make.fun-best--kart--racer--game--20261222--1600-ff69b4)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)statically, e.g. `python3 -m http.server` then visit
-`http://localhost:8000/game/`. No build step.
+ [![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600) ![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/bunana-can/kart-racer-20261223/rank.svg) ![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/bunana-can/kart-racer-20261223/reward.svg)`http://localhost:8000/game/`. No build step.
 
 Hand-in program (Node 22):
 
