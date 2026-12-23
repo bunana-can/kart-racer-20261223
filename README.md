@@ -45,7 +45,7 @@ chequered line first to take the trophy.
 ## Run
 
 Open `game/index.html` in any modern browser, or serve the folder
-statically, e.g. `python3 -m http.server` then visit
+[![make.fun bounty](https://img.shields.io/badge/make.fun-best--kart--racer--game--20261222--1600-ff69b4)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)statically, e.g. `python3 -m http.server` then visit
 `http://localhost:8000/game/`. No build step.
 
 Hand-in program (Node 22):
